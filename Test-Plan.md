@@ -1,5 +1,7 @@
 # Generate a Maven Project
 
+**Quickstart with dependency search**
+
 1. Open VS Code without opening any folder.
 1. Open `Command Palette`, execute command `Spring Initializr: Generate a Maven Project`.
 1. Input a invalid `Group Id`, verify:
@@ -24,7 +26,17 @@
     1. Selected dependencies are added under `<dependencies>` tag.
 1. Verify the folder structure is organized as `Group Id`.
 
-# Generate a Maven Project
+**Quickstart with last settings**
+
+1. Open `Command Palette`, execute command `Spring Initializr: Generate a Maven Project`.
+1. Input a valid `Group Id`, e.g. `com.microsoft.example`, press `<Enter>`.
+1. Input a valid `Artifact Id`, e.g. `sample-artifact`, press `Enter`.
+1. Press `<Enter>` on `Use Last Settings`, verify:
+    1. The dialog shows the dependeny(ies) name in last settings.
+1. Choose a target folder, open it and verify the `pom.xml`, using same steps above. 
+
+
+# Generate a Gradle Project
 
 Same steps with above, but using command `Spring Initializr: Generate a Gradle Project`.
 
