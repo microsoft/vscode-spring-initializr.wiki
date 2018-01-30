@@ -10,6 +10,8 @@
 1. Input a invalid `Artifact Id`, verify:
     1. It doesn't pass the validation.
 1. Input a valid `Artifact Id`, e.g. `sample-artifact`, press `Enter`.
+1. Select a version, verify:
+    1. It lists compatible dependencies for the specified version you selected.
 1. Select some dependencies, verify:
     1. Selected dependency is entitled by a check mark, and is placed ahead of the dependency list.
     1. Can cancel the selection by pressing `<Enter>` on a selected dependency.
