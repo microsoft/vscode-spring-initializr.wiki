@@ -56,3 +56,15 @@ After that, verify `build.gradle` instead of `pom.xml`.
 1. Open `Command Palette`, execute command `Spring Initializr: Generate a Maven Project`.
 1. Verify:
     1. `GroupId` and `ArtifactId` are filled by the specified default values.
+
+
+# Edit Starters for Spring Boot Maven projects.
+1. Generate a maven project as above, select some dependencies.
+2. Open `pom.xml` file, verify current value of `dependencies` node.
+3. Right click on the editing area of the file, choose `Edit starters`.
+4. In the QuickPick box, do some selection and unselection, and proceed following the prompt messages.
+5. Verify:
+    1. The `pom.xml` file is modified, and the project can still be built by `mvn package`.
+    2. Corresponding `<dependency>` nodes are added/removed.
+    3. For dependencies with `bom` information, e.g. `azure`, a `<DependencyManagement>` node is added into the pom file.
+    4. For dependencies with `repository` information, e.g. `Spring Shell`, a `<repository>` node is added into the pom file.
